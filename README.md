@@ -18,4 +18,4 @@ Using Python (`Pandas`), I processed over 540,000 raw transaction records:
 * **Geographic Spread:** While the UK market dominates, strong secondary purchasing signals emerge from European hubs like Germany and France, presenting cross-border shipping optimization opportunities.
 
 ## 📊 Visual Artifacts
-![Kaggle Insights](kaggle_ecommerce_insights.png)
+![Kaggle Insights](UK_Online_Retail_Analysis.png)
